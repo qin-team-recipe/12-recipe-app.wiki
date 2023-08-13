@@ -19,4 +19,4 @@
 |  | レシピ編集 | /recipes/[id]/edit |
 |  | レシピ追加 | /recipes/add |
 |  | レシピ下書き | /recipes/draft |
-|  | 買い物リスト | /shipping-lists |
+|  | 買い物リスト | /shopping-lists |
